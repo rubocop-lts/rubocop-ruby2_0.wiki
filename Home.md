@@ -2,7 +2,7 @@ Welcome to the rubocop-ruby2_0 wiki!
 
 # Rubocop Ecosystem
 
-## Not Compatible with = Ruby 2.0
+## Not Compatible with Ruby `= 2.0`
 
 ### Missing `required_ruby_version`
 
