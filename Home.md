@@ -1,6 +1,10 @@
 Welcome to the rubocop-ruby2_0 wiki!
 
-# Rubocop Ecosystem Not Compatible with = Ruby 2.0, but Missing `required_ruby_version`
+# Rubocop Ecosystem
+
+## Not Compatible with = Ruby 2.0
+
+### Missing `required_ruby_version`
 
 Gem: [rubocop-md](https://github.com/rubocop/rubocop-md)
 Version: 0.2.0
